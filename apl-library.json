@@ -1,20 +1,20 @@
 {
-  "name": "fastcrud",
-  "package": "fastcrud",
-  "version": "1.0.0",
-  "title": "مكتبة fastcrud — مكتبة fastcrud للغة APL للغة APL",
-  "description": "مكتبة fastcrud للغة APL. كلمات عربية للغة APL تلف حزمة fastcrud.",
-  "entry": "fastcrud_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastcrud"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastcrud"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastcrud"
+ "name": "fastcrud",
+ "package": "fastcrud",
+ "version": "1.0.0",
+ "title": "مكتبة fastcrud للغة APL",
+ "description": "مكتبة fastcrud للغة APL. كلمات عربية للغة APL تلف حزمة fastcrud.",
+ "entry": "fastcrud_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastcrud"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastcrud"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastcrud"
 }
